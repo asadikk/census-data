@@ -1,0 +1,34 @@
+Part3:
+
+1)
+California: Lost 1
+Texas: Gained 2
+Florida: Gained 1
+New York: Lost 1
+Illinois: Lost 1
+Pennsylvania: Lost 1
+Ohio: Lost 1
+Michigan: Lost 1
+North Carolina: Gained 1
+...
+(It would take a long time for me to type out each one)
+Generally speaking, the apportionments changed from 2010 - 2020,
+some states gained some and some states lost some
+
+
+2) Puerto Rico would be apportioned 5 seats and D.C. would be
+apportioned only 1 seat.
+
+
+Part4:
+
+1) In Lab 6 and 7, we moved via node.left and node.right whereas
+here we use indexing in percolate_up() and percolate_down() to find
+the parent and check the children, respectively.
+
+2) O(Nlog(k)) (I think, although I could be wrong)
+
+3) Since only the winning state's priority changes, a max-heap is a rational
+choice here although, I could see how a list may work here as well, albeit
+somewhat less efficiently.
+

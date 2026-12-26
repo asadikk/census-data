@@ -1,0 +1,53 @@
+STATENUM,NAME,CENSUS_POP_EST
+1,Alabama,5030053
+2,Alaska,736081
+3,Arizona,7158923
+4,Arkansas,3013756
+5,California,39576757
+6,Colorado,5782171
+7,Connecticut,3608298
+8,Delaware,990837
+X,District of Columbia,689545
+9,Florida,21570527
+10,Georgia,10725274
+11,Hawaii,1460137
+12,Idaho,1841377
+13,Illinois,12822739
+14,Indiana,6790280
+15,Iowa,3192406
+16,Kansas,2940865
+17,Kentucky,4509342
+18,Louisiana,4661468
+19,Maine,1363582
+20,Maryland,6185278
+21,Massachusetts,7033469
+22,Michigan,10084442
+23,Minnesota,5709752
+24,Mississippi,2963914
+25,Missouri,6160281
+26,Montana,1085407
+27,Nebraska,1963333
+28,Nevada,3108462
+29,New Hampshire,1379089
+30,New Jersey,9294493
+31,New Mexico,2120220
+32,New York,20215751
+33,North Carolina,10453948
+34,North Dakota,779702
+35,Ohio,11808848
+36,Oklahoma,3963516
+37,Oregon,4241500
+38,Pennsylvania,13011844
+X,Puerto Rico,3285874
+39,Rhode Island,1098163
+40,South Carolina,5124712
+41,South Dakota,887770
+42,Tennessee,6916897
+43,Texas,29183290
+44,Utah,3275252
+45,Vermont,643503
+46,Virginia,8654542
+47,Washington,7715946
+48,West Virginia,1795045
+49,Wisconsin,5897473
+50,Wyoming,577719
